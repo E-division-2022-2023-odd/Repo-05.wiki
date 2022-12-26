@@ -20,14 +20,14 @@ Hubli Decathlon is in need of ball shooting machine during the practice session 
 |10|Which type balls we are going to use?|Ping-Pong balls|Objective|
 ## 1.2Basic Survey & Requirements
 |Sl.no|Observation from surveys|Requirements|
-|-----|------------------------|------------|
+|---|------------------------|------------|
 |1|Weight of the machine|It should be easy to carry & transportable|
 |2|No of operations|the Machine should work fine for at least 8 to 10 attempts|
 |3|Cost|Machine should be built with minimum budget|
 |4|Material to be used|materials used to build, must be light weight & good quality|
 ## 1.3 Identifying clients objectives
 |Sl.no|objectives|
-|-----|----------|
+|---|----------|
 |1|Machine should be semi automatic|
 |2|Machine should be portable|
 |3|Machine should be user friendly|
@@ -46,7 +46,7 @@ Problem definition version 0.2
 Design a semi-automatic ball shooting machine, which is able to do accurate shooting  process, it should be portable and user friendly.Machine must not exceed the volume of 2 cubic feets , should be able to shoot atleast 10 balls  per minute, budget to build should not exceed Rs. 4000 andit should work for 1 hour continuously.
 ## 1.5 Establish Functions
 |Sl.no|Functions|
-|-----|---------|
+|---|---------|
 |1|Store ball|
 |2|move ball|
 |3|detect ball|
