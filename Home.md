@@ -10,7 +10,7 @@ Hubli Decathlon is in need of ball shooting machine during the practice session 
 |-----|---------|-------|--------------------------------|
 |1|Should machine be automatic or manual?|The machine should be semi automatic|Objective|
 |2|Should machine be portable or fixed?|Portable|Objective|
-|3|What should be the maximum size of the machine?|2ft*2ft*2ft|Constraint|
+|3|What should be the maximum size of the machine?|2ft * 2ft * 2 ft |Constraint|
 |4|What should be the weight of machine|Less than 1 kg |Constraint|
 |5|How many balls should be stored?|5 balls|Constraint|
 |6|What should be the size of the ball?|40mm|constraint|
