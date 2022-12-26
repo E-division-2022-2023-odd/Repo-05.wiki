@@ -32,7 +32,7 @@ Hubli Decathlon is in need of ball shooting machine during the practice session 
 |2|Machine should be portable|
 |3|Machine should be user friendly|
 
-##Problem definition version 0.1|
+## Problem definition version 0.1|
 
 Design a semi-automatic ball shooting machine ,it should be portable and user-friendly.
 
@@ -46,7 +46,7 @@ Design a semi-automatic ball shooting machine ,it should be portable and user-fr
 |5|It should store at least 5 balls|
 |6|size of the ball should be 40mm|
 
-##Problem definition version 0.2|
+## Problem definition version 0.2|
 
 Design a semi-automatic ball shooting machine, which is able to do accurate shooting  process, it should be portable and user friendly.Machine must not exceed the volume of 2 cubic feets , should be able to shoot atleast 10 balls  per minute, budget to build should not exceed Rs. 4000 andit should work for 1 hour continuously.
 
@@ -61,7 +61,7 @@ Design a semi-automatic ball shooting machine, which is able to do accurate shoo
 |6|shoot ball|
 
 
-##Problem definition version 0.3|
+## Problem definition version 0.3|
 
 Design a semi-automatic ball shooting machine, which is able to do accurate shooting process, it should be portable and user-friendly. Machine must not exceed the volume of 2 cubic feet, should be able to shoot atleast 10 balls per minute, budget to build should not exceed Rs. 4000 and it should work for 1 hours continuously. Machine should indicate the user when container is empty .
 
