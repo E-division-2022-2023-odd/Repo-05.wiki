@@ -46,11 +46,11 @@ Design a semi-automatic ball shooting machine ,it should be portable and user-fr
 |5|It should store at least 5 balls|
 |6|size of the ball should be 40mm|
 
-## Problem definition version 0.2|
+## Problem definition version 0.2
 
 Design a semi-automatic ball shooting machine, which is able to do accurate shooting  process, it should be portable and user friendly.Machine must not exceed the volume of 2 cubic feets , should be able to shoot atleast 10 balls  per minute, budget to build should not exceed Rs. 4000 andit should work for 1 hour continuously.
 
-## 1.5 Establish Functions
+## 1.5 Functions
 |Sl.no|Functions|
 |---|---------|
 |1|Shoot the ball|
