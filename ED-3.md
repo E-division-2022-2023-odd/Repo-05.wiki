@@ -4,7 +4,7 @@
 |1|Cost|5|
 |2|Saftey|9|
 |3|Ease of use|8|
-||4|Installation|2|
+|4|Installation|2|
 |5|Maintainance|6|
 |6|Space|4|
 |7|Use of standard    |7|
@@ -23,7 +23,21 @@
 |9||Negative|
 |10||Total Score|
 
-Selected Design
+## Selected Design
+
+
+
+
+
+## Function Clustering
+
+
+
+
+
+## Subsystem List
+|Sl.No|Subsystems|
+|-----|----------| 
 
 
 
