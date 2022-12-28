@@ -53,15 +53,15 @@ Design a semi-automatic ball shooting machine, which is able to do accurate shoo
 ## 1.5 Establish Functions
 |Sl.no|Functions|
 |---|---------|
-|1|Store ball|
-|2|move ball|
-|3|detect ball|
-|4|Hold ball|
-|5|check ball availability|
-|6|shoot ball|
-|7|Detect empty container|
+|1|Shoot the ball|
+|2|Shoot in different angle|
+|3|Store the ball|
+|4|Sence the ball|
+|5|Hold the ball|
+|6|Detect the container|
+|7|User input ( keyboard, buttons)|
+ 
+## Problem definition version 0.3
 
-## Problem definition version 0.3|
 
-Design a semi-automatic ball shooting machine, which is able to do accurate shooting process, it should be portable and user-friendly. Machine must not exceed the volume of 2 cubic feet, should be able to shoot atleast 10 balls per minute, budget to build should not exceed Rs. 4000 and it should work for 1 hours continuously. Machine should indicate the user when container is empty.The machine can shoot the ball and it has to shoot in different angle has to store the balls have the capacity of sensing the ball, hold the ball,has to detect the empty container should involve user inputs like mobile,buttons,keyboard.
-
+Design a semi-automatic ball shooting machine, which is able to do accurate shooting process, it should be portable and user-friendly. Machine must not exceed the volume of 2 cubic feet, should be able to shoot atleast 10 balls per minute, budget to build should not exceed Rs. 4000 and it should work for 1 hours continuously. Machine should able to shoot the ball and has to shoot in different angle it has to have the capability of storing the ball,sense the ball ,hold the ball, detect the empty container, it should involve user inputs like mobile ,buttons ,keyboard.
