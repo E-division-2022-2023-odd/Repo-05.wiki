@@ -11,5 +11,5 @@
 |6|Shoot ball|
 |7|Sense empty container|
 
-## 2.2 Function tree
-[ed2 function tree .pdf](https://github.com/E-division-2022-2023-odd/Repo-05/files/10315016/ed2.function.tree.pdf)
+## 2.2 Function Tree 
+["C:\Users\Hp\OneDrive\Documents\ed2 function tree .pdf"]("C:\Users\Hp\OneDrive\Documents\ed2 function tree .pdf")
