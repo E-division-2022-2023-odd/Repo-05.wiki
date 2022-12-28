@@ -11,6 +11,9 @@
 |6|Shoot ball|
 |7|Sense empty container|
 
-## 2.2 Function Tree 
+## 2.2 Function Tree
+![image](https://user-images.githubusercontent.com/120401261/209841336-4e9b8cbf-cb68-498a-80bb-584f3a4c8356.png)
+
+
 
 
