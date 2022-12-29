@@ -12,16 +12,16 @@
 ## Pugh Chart for Concept Design Selection
 |sl.No|Objectives|Scores|Concept Design 1|Concept Design 2|Concept design 3|Concept design 4|Concept design 5|
 |-----|----------|------|----------------|----------------|----------------|----------------|----------------|
-|1|Cost|5| 
-|2|saftey|9|
-|3|Ease of use|8|
-|4|Installation|2|
-|5|Mainatainance|6|
-|6|Space|4|
-|7|Use of standard material|7|
-|8||Positive|
-|9||Negative|
-|10||Total Score|
+|1|Cost|5|+|datum|-|--|0|
+|2|saftey|9|++|datum|-|0|+|
+|3|Ease of use|8|++|datum|+|+|+|
+|4|Installation|2|++|datum|++|-|0|
+|5|Mainatainance|6|+|datum|+|0|+|
+|6|Space|4|-|datum|0|-|-|
+|7|Use of standard material|6|-|datum|0|++|+|
+|8||Positive|49|0|18|20|29|
+|9||Negative|-10|0|-14|-16|-6|
+|10||Total Score|39|0|4|4|23|
 
 ## Selected Design
 
