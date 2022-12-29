@@ -15,7 +15,8 @@
 ## 2.2 Function Tree
 ![image](https://user-images.githubusercontent.com/120401261/209841336-4e9b8cbf-cb68-498a-80bb-584f3a4c8356.png)
 ## Morphological Chart
-[555.docx](https://github.com/E-division-2022-2023-odd/Repo-05/files/10316209/555.docx)
+![scvv](https://user-images.githubusercontent.com/120401261/209889944-e440983c-1b86-4243-a159-19822ab902bd.jpg)
+
 
 
 
