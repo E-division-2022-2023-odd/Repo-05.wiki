@@ -22,15 +22,23 @@
 
 ## Concept Designs
 ### Design 1
-![pramod p](https://user-images.githubusercontent.com/120401261/209864773-9c60bdd4-bbe6-4e0f-b188-09c55a282bd6.jpg)
-### Design 2 
-![dashami](https://user-images.githubusercontent.com/120401261/209865014-ea74cf00-d9d3-46f9-b0a1-ae7ba986d964.jpg)
-### Design 3
-![sindhu p](https://user-images.githubusercontent.com/120401261/209865254-a19096db-8ddd-47cc-b6ba-2f7ed933b636.jpg)
-### Design 4
-![prakashgouda ](https://user-images.githubusercontent.com/120401261/209865311-56a3a85a-a7f4-4e65-a8c0-18f6ea734b86.jpg)
-### Design 5
-![its me](https://user-images.githubusercontent.com/120401261/209865448-952ee306-8a09-4116-8e86-d4d477a6cdfa.jpg)
+![dashami](https://user-images.githubusercontent.com/120401261/209896168-22d300a3-69ef-4e42-90c8-cd9a68592f65.jpg)
+
+
+## Design 2
+![sindhu s](https://user-images.githubusercontent.com/120401261/209896284-d542c46e-ce48-4560-9c5e-3df35da13841.jpg)
+
+## Design 3
+![prakash1](https://user-images.githubusercontent.com/120401261/209896355-3ff81fc1-23c6-4811-b60d-9d2ad5c86503.jpg)
+
+## Design 4
+![prakash g s](https://user-images.githubusercontent.com/120401261/209896421-3256c910-7889-4972-8602-edb5941d80cb.jpg)
+
+## Design 5
+![pramod s](https://user-images.githubusercontent.com/120401261/209896462-e44fb766-67cc-4b01-8db0-b5e9e6da6440.jpg)
+
+
+
 
 
 
