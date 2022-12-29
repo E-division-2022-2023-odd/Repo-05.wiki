@@ -32,7 +32,7 @@ Hubli Decathlon is in need of ball shooting machine during the practice session 
 |2|Machine should be portable|
 |3|Machine should be user friendly|
 
-## Problem definition version 0.1|
+## Problem definition version 0.1
 
 Design a semi-automatic ball shooting machine ,it should be portable and user-friendly.
 
