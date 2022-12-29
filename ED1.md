@@ -39,7 +39,7 @@ Design a semi-automatic ball shooting machine ,it should be portable and user-fr
 ## 1.4 Identify constraints
 |Sl.no|constraints|
 |---|---|
-|1|Machine should be less weighted|
+|1|Machine should be less than 3kg|
 |2|dimensions 2 cubic ft|
 |3|Machine should be durable for 8 to 10 uses|
 |4|cost of the machine should be within Rs 4000|
@@ -48,7 +48,7 @@ Design a semi-automatic ball shooting machine ,it should be portable and user-fr
 
 ## Problem definition version 0.2
 
-Design a semi-automatic ball shooting machine, which is able to do accurate shooting  process, it should be portable and user friendly.Machine must not exceed the volume of 2 cubic feets , should be able to shoot atleast 10 balls  per minute, budget to build should not exceed Rs. 4000 andit should work for 1 hour continuously.
+Design a semi-automatic ball shooting machine, which should be portable and user-friendly  and able to do accurate shooting  process, it should be portable and user friendly .Machine must not exceed the volume of 2 cubic feets , should be able to shoot atleast 10 balls  per minute, budget to build should not exceed Rs. 4000 and it should work for 1 hour continuously.
 
 ## 1.5 Functions
 |Sl.no|Functions|
@@ -58,8 +58,7 @@ Design a semi-automatic ball shooting machine, which is able to do accurate shoo
 |3|Store the ball|
 |4|Sence the ball|
 |5|Hold the ball|
-|6|Detect the container|
-|7|User input ( keyboard, buttons)|
+|6|User input |
  
 ## Problem definition version 0.3
 
