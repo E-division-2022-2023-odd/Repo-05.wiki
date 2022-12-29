@@ -1,5 +1,5 @@
 
-# 2 Conceptual Design And Project Architecture
+# Concept generation
 
 ## 2.1 Establishing Functions
 |Sl.No|Functions|
