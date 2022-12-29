@@ -13,9 +13,13 @@
 |7|Sense empty container|
 
 ## 2.2 Function Tree
-![image](https://user-images.githubusercontent.com/120401261/209841336-4e9b8cbf-cb68-498a-80bb-584f3a4c8356.png)
+![image](https://user-images.githubusercontent.com/120401261/209905101-6fec4d52-8ddf-4eb6-92d4-3ab2585e3341.png)
+
+
+
 ## Morphological Chart
-![scvv](https://user-images.githubusercontent.com/120401261/209889944-e440983c-1b86-4243-a159-19822ab902bd.jpg)
+
+
 
 
 
