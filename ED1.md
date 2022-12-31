@@ -42,10 +42,9 @@ Design a semi-automatic ball shooting machine ,it should be portable and user-fr
 |---|---|
 |1|Machine should be less than 3kg|
 |2|dimensions 2 cubic ft|
-|3|Machine should be durable for 8 to 10 uses|
-|4|cost of the machine should be within Rs 4000|
-|5|It should store at least 5 balls|
-|6|size of the ball should be 40mm|
+|3|cost of the machine should be within Rs 4000|
+|4|It should store at least 5 balls|
+|5|size of the ball should be 40mm|
 
 ## Problem definition version 0.2
 
