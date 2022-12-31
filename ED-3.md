@@ -5,9 +5,8 @@
 |1|Cost|5|
 |2|Saftey|9|
 |3|Ease of use|8|
-|4|Installation|2|
-|5|Maintainance |6|
-|6|Use of standard materials|7|
+|4|Use of standard materials|7|
+|5|Portability|
 
 ## Pugh Chart for Concept Design Selection
 |sl.No|Objectives|Scores|Concept Design 1|Concept Design 2|Concept design 3|Concept design 4|Concept design 5|
@@ -15,12 +14,11 @@
 |1|Cost|5|+|datum|-|--|0|
 |2|saftey|9|++|datum|-|0|+|
 |3|Ease of use|8|++|datum|+|+|+|
-|4|Installation|2|++|datum|++|-|0|
-|5|Mainatainance|6|+|datum|+|0|+|
-|6|Use of standard material|7|
-|7||Positive|49|0|18|20|29|
-|8||Negative|-10|0|-14|-16|-6|
-|9||Total Score|39|0|4|4|23|
+|4|Use of standard material|7|
+|5|Portability
+|7||Positive|29|0|31|22|24|
+|8||Negative|0|23|17|16|
+|9||Total Score|29|8|5|8|
 
 ## Selected Design
 ![dashami](https://user-images.githubusercontent.com/120401261/209896594-b64eeb50-ef8f-45ae-9d5b-1d839eda08a9.jpg)
@@ -42,6 +40,11 @@
 ## Subsystem List
 |Sl.No|Subsystems|
 |-----|----------| 
+|1|Ball collection unit|
+|2|Transportation unit|
+|3|Shooting unit|
+|4|Indication unit|
+
 
 
 
