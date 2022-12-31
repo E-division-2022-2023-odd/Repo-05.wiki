@@ -41,11 +41,17 @@
 |Sl.No|Subsystems|
 |-----|----------| 
 |1|Ball collection unit|
-|2|Transportation unit|
-|3|Shooting unit|
-|4|Indication unit|
+|2|Shooting unit|
+|3|Indication unit|
 
-
+##  Interaction Details 
+### Ball collection Unit
+|Interaction|Shooting unit|Indication Unit|
+|-----------|-------------|---------------|
+|Spatial||||
+|Data||||
+Material||||
+### Shooting Unit
 
 
 
