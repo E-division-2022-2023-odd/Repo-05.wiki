@@ -10,18 +10,14 @@
 ## 3D MODEL
 ## FLOW CHART 
 ## CIRCUIT DIAGRAM
-![WhatsApp Image 2023-01-18 at 19 55 14](https://user-images.githubusercontent.com/120375672/213736309-e048ff4e-b5cf-4d12-ab6c-813c5e9a82ff.jpg)
 ## BILL OF MATERIALS
 # 03.INDICATION UNIT
 ## 3D MODEL
 ## FLOW CHART
 ## CIRCUIT DIAGRAM
-![WhatsApp Image 2023-01-18 at 19 59 06](https://user-images.githubusercontent.com/120375672/213736475-ec9cddcb-3c90-418a-8f55-877e58715569.jpg)
-
 ## BILL OF MATERIALS
 # FINAL MODEL
 ## 3D MODEL
 ## FLOW CHART
 ## CIRCUIT DIAGRAM
-![WhatsApp Image 2023-01-18 at 20 01 10](https://user-images.githubusercontent.com/120375672/213736615-cc85f3b3-c875-4c93-8acd-62e9056522d7.jpg)
 ## BILL OF MATERIALS
