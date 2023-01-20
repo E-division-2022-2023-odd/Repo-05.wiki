@@ -5,8 +5,6 @@
 ## 3D MODEL
 ## FLOW CHART
 ## CIRCUIT DIAGRAM
-## [Doc1.docx](https://github.com/E-division-2022-2023-odd/Repo-05/files/10467732/Doc1.docx)
-
 ## BILL OF MATERIALS
 # 02.SHOOTING UNIT
 ## 3D MODEL
