@@ -1,21 +1,10 @@
 # virtual implementation 
 
-
+ 
 # 01.SHOOTING UNIT
 ## 3D MODEL
-
 ## FLOW CHART
-
 ## CIRCUIT DIAGRAM
-
-
-
-![image](https://user-images.githubusercontent.com/120375672/213745390-efd68046-1b9a-4773-972b-4aa9c651667b.png)
-
-
-
-
-
 ## BILL OF MATERIALS
 # 02.SHOOTING UNIT
 ## 3D MODEL
@@ -27,7 +16,7 @@
 ## FLOW CHART
 ## CIRCUIT DIAGRAM
 ## BILL OF MATERIALS
-# FINAL MODEL
+# 04.FINAL MODEL
 ## 3D MODEL
 ## FLOW CHART
 ## CIRCUIT DIAGRAM
